@@ -8,7 +8,7 @@
 
 import UIKit
 
-@objc public protocol AACircleCropViewControllerDelegate: class {
+@objc public protocol AACircleCropViewControllerDelegate: AnyObject {
     func circleCropDidCropImage(_ image: UIImage)
     @objc optional func circleCropDidCancel()
 }

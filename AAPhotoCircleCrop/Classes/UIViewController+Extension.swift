@@ -5,7 +5,7 @@
 //  Copyright © 2017 Andrea Antonioni. All rights reserved.
 //
 
-import Foundation
+import UIKit
 
 extension UIViewController {
     
